@@ -5,7 +5,7 @@
   "description": "A minimalistic wallet GUI for c-lightning",
   "bin": "dist/cli.js",
   "scripts": {
-    "start": "./scripts/start.sh",
+    "start": "node init && ./scripts/start.sh",
     "prepublishOnly": "npm run dist:npm",
     "dist:npm": "./scripts/build.sh",
     "dist:cordova": "cd cordova && npm run dist --",
