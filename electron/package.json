@@ -4,7 +4,7 @@
   "private": true,
   "main": "main.js",
   "scripts": {
-    "start": "electron .",
+    "start": "node init && electron .",
     "dist": "./build.sh"
   },
   "author": "Nadav Ivgi <nadav@shesek.info>",
